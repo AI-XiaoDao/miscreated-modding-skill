@@ -51,7 +51,7 @@
 | [Svaltek/MisModKitchen](https://gitlab.com/svaltek/public/mismodkitchen) | 名字像文档，实为发布工具，不是 API 手册。 |
 | [MisModding/mFramework2](https://github.com/MisModding/mFramework2) | 社区框架，最后 push 2021-08-28；homepage 的 Pages 站已 404。 |
 | [MisModding/MiscreatedServerPluginLoader](https://github.com/MisModding/MiscreatedServerPluginLoader) | 加载未打包/本地脚本的高级插件加载器（2022）。 |
-| [SvalTek/MisExtender](https://github.com/SvalTek/MisExtender) | Lua 调外部命令（Deno），用于外部 API/自动化；2026-03 有更新。已读文档并蒸馏成 [community-misextender.md](community-misextender.md)（社区，无 LICENSE/release，未实测）。 |
+| [SvalTek/MisExtender](https://github.com/SvalTek/MisExtender) | Lua 调外部命令（Deno），用于外部 API/自动化；2026-03 有更新。社区仓库，无 LICENSE/release，未实测；本包不复制其文档内容。 |
 | [Spafbi/mis-information](https://github.com/Spafbi/mis-information) | 跟踪各版本 Lua/XML 变化（MIT）；最后 push 2026-06（v1.2.5 快照）。2026-12-23 与 1.2.10 对比：Lua 仅新增 UIBridge.lua + cef_uibridge_loader.lua，零内容变更；详见 [current-1.2.10-script-facts.md](current-1.2.10-script-facts.md)。 |
 | [Modding requests / 已加功能表](https://docs.google.com/spreadsheets/d/1xDgNs_XqrY1U0swqOLfBuNdW5uXbbjKYg2xTWBFCPGg/edit) | 2026-12-23 读取 CSV：34 条请求（31 Accepted），第 4 列 “Feedback from Entrada Devs” 记有 2020-04..11 的开发者反馈。已蒸馏成 [post-111-api-additions.md](post-111-api-additions.md)。原表仍在改，别把 TRUE 当已上线。 |
 

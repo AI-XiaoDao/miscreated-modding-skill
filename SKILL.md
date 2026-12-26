@@ -185,6 +185,4 @@ end)
 - [mis-scriptbinds.txt](references/mis-scriptbinds.txt)：1.11 社区导出的函数索引（BSD-2-Clause，许可见 [references/mis-scriptbinds.LICENSE.txt](references/mis-scriptbinds.LICENSE.txt)）。
 - [workshop-and-upload.md](references/workshop-and-upload.md)：打包/上传/部署工作流与证据边界。
 - [community-mismodding.md](references/community-mismodding.md)：MisModding 指南/工作区/工具索引。
-- [community-misextender.md](references/community-misextender.md)：MisExtender 外部命令桥（未实测、非官方）。
-
 社区资料有版本滞后与未验证声明。引用时保留原链接与证据状态，不要升级成“官方已确认”。

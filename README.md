@@ -42,5 +42,7 @@
 - [hendrikp/MisScriptBinds](https://github.com/hendrikp/MisScriptBinds) 的 1.11 函数索引（`references/mis-scriptbinds.txt`，不是官方清单；BSD-2-Clause，许可原文在 `references/mis-scriptbinds.LICENSE.txt`）。
 - 其它社区/官方来源与状态见 `references/official-sources.md`、`references/community-mismodding.md`。
 
-第三方资料的权利归各作者；转载/改写时保留署名、来源链接与各自的许可要求。MisModding-101 为 CC-BY-SA-4.0，
-其摘要遵循同一许可；仅用于分享时请保留本说明。除上述第三方内容外，本仓库原创文本暂未声明整体开源许可，版权归仓库所有者。
+除第三方内容外，本仓库原创内容采用 [MIT License](LICENSE)。第三方资料的权利归各作者；转载/改写时保留署名、来源链接与各自的许可要求。
+其中 MisModding-101 为 CC-BY-SA-4.0，`references/community-mismodding.md` 的对应摘要遵循同一许可；
+`references/mis-scriptbinds.txt` 遵循随附的 BSD-2-Clause（`references/mis-scriptbinds.LICENSE.txt`）。
+完整归属见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
